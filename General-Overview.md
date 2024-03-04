@@ -1,4 +1,4 @@
-< [Home](Home.md)
+< [Home](Home)
 
 # The TRT Avionics Subteam
 
@@ -22,7 +22,7 @@ Our team researches and develops the main telemetry system for the competition r
 - State estimation
 - Data logging
 - Stage Detection
-- Custom PCB design ([~~Unified Board~~](Unified-Board.md))
+- Custom PCB design ([~~Unified Board~~](Unified-Board))
 
 #### In-Progress Features
 - Live video streaming
@@ -53,4 +53,4 @@ We use a variety of tools and languages to develop our systems:
 
 See Slack for information about meetings and other team events.
 
-See the [Getting Started](Getting-Started.md) page for information about how to get started working with us. Useful for both new and experienced members.
+See the [Getting Started](Getting-Started) page for information about how to get started working with us. Useful for both new and experienced members.

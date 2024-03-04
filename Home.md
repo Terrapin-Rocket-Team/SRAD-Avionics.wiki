@@ -13,11 +13,11 @@ Our mission and important information about the Avionics subteam.
 
 ---
 
-### [Getting Started](Getting-Started.md)
+### [Getting Started](Getting-Started)
 Information about how to get started working with us. For both new and experienced members.
 
 ---
 
-### [~~Avionics-specific Equipment Information~~](Avionics-Equip.md)
+### [~~Avionics-specific Equipment Information~~](Avionics-Equip)
 A list of the equipment we use and have used in the past.
 
