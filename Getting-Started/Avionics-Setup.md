@@ -18,7 +18,7 @@ We use KiCad for PCB design, and SolidWorks for all CAD work. We use GitHub for 
 ## Best Practices/Standards
 
 ### Code:
-- Use `snake_case` or `camelCase` for variable and function names. Do not start variables and functions with an upper case letter.
+- Use `camelCase` for variable and function names. Do not start variables and functions with an upper case letter.
 - Use `PascalCase` for class names. Start class names with an upper case letter.
 - Use `UPPER_CASE` for constants. Separate words with underscores.
 - Use descriptive names for variables, functions, and classes, especially if they are public.

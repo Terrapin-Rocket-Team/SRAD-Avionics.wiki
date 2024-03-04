@@ -1,3 +1,5 @@
+[Home](Home)/Avionics Equipment
+
 # Avionics-specific Equipment Information
 ### Current Equipment
 - [~~Unified Board~~]() - Our custom-designed and -built PCB that the Flight computer and sensors are mounted to.

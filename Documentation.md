@@ -4,7 +4,13 @@
 This is the documentation for the SRAD Avionics platform. It is intended to be a comprehensive guide to the systems and tools we use to develop our avionics systems. This includes the flight computer, ground station, and any other systems we develop.
 
 ## General Overview
+There are two main folders. The "Spaceport" folder contains the files that relate to the competition. The "Side Projects" folder contains projects that people have started but are either not ready for or not related to the competition.
+
 ### Code:
+Look [here](Install-PlatformIO) for information about how to run code on the flight computer.
+
+The flight computer code can be found under `Spaceport/23-24/Code/Teensy-based Avionics/`.
+
 All sensor implementations, main, and the State is stored in the `src` folder.
 
 The `lib` folder contains some libraries used in the project, both custom written and third-party.
@@ -40,3 +46,14 @@ You can see our current implementation of each sensor by following the links to 
   - [~~`Fake[Sensor].h`~~]() - Fake sensor implementations for testing.
 
 ### Hardware:
+Files are located at `Spaceport/23-24/PCBs/Unified Board`. The other files are no longer in use. (see [~~Master Board~~](Master-Board))
+- [~~`Unified Board`~~]() - Our custom-designed and -built PCB that the Flight computer and sensors are mounted to.
+- [~~`Teensy 4.1`~~]() - Our flight computer of choice. A highly capable Arduino-based board.
+- [~~`STM32`~~]() - Our in-progress Teensy replacement.
+
+## Ground Station
+The ground station is the interface between the flight computer and the user. It is responsible for receiving data from the flight computer, and displaying it on a nice UI. It uses an Arduino to receive data and passes that data to a computer via serial. See [~~Ground Station~~](Ground-Station) for more information.
+- [~~`Arduino Uno`~~]() - The microcontroller currently used in the ground station.
+
+## Live Video Streaming
+We are currently working on implementing live video streaming from the rocket to the ground station. This will be done using a Raspberry Pi and a camera module. See [~~Live Video Streaming~~](Live-Video-Streaming) for more information.

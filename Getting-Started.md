@@ -7,7 +7,7 @@ If you are new to TRT and/or new to coding for Arduino/Embedded Systems, start [
 
 If you are coming from another subteam, and are familiar with C++, start [~~here~~](apple.com).
 
-If you already know the basics and are looking for documentation on specific features, go [~~here~~](umd.edu).
+If you already know the basics and are looking for documentation on specific features, go [here](Documentation).
 
 ## Getting started with Hardware:
 If you are new to TRT and/or new to PCB design or CAD work, start [~~here~~](maryland.gov).
