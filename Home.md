@@ -8,7 +8,7 @@ More information will come as documentation is added. Please feel free to contri
 
 ---
 
-### [General Overview](General-Overview.md)
+### [General Overview](General-Overview)
 Our mission and important information about the Avionics subteam.
 
 ---
