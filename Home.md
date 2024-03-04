@@ -18,6 +18,10 @@ Information about how to get started working with us. For both new and experienc
 
 ---
 
-### [~~Avionics-specific Equipment Information~~](Avionics-Equip)
+### [Avionics-specific Equipment Information](Avionics-Equip)
 A list of the equipment we use and have used in the past.
 
+---
+
+### [Documentation](Documentation)
+Dive straight into the documentation for our systems.
