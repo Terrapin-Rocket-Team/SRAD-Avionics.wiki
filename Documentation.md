@@ -4,10 +4,10 @@
 This is the documentation for the SRAD Avionics platform. It is intended to be a comprehensive guide to the systems and tools we use to develop our avionics systems. This includes the flight computer, ground station, and any other systems we develop.
 
 ## General Overview
-There are two main folders. The "Spaceport" folder contains the files that relate to the competition. The "Side Projects" folder contains projects that people have started but are either not ready for or not related to the competition.
+There are two main folders in the repository. The "Spaceport" folder contains the files that relate to the competition. The "Side Projects" folder contains projects that people have started but are either not ready for or not related to the competition.
 
 ### Code:
-Look [here](Install-PlatformIO) for information about how to run code on the flight computer.
+Look [~~here~~](Install-PlatformIO) for information about how to run code on the flight computer.
 
 The flight computer code can be found under `Spaceport/23-24/Code/Teensy-based Avionics/`.
 
