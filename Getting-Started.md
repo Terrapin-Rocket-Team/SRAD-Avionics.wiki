@@ -30,3 +30,7 @@ If you know how to use that software but need help navigating `git` or GitHub, g
 - SRAD: Student Researched and Developed (our Spaceport America Cup rocket category)
 - SAC: Spaceport America Cup (the competition we go to every year)
 - MC or uC: Microcontroller (the brain of the flight computer)
+- PSRAM: Pseudo Static Random Access Memory (a type of volatile memory that is very fast)
+- SD: Secure Digital (a type of memory card)
+- SPI: Serial Peripheral Interface (a communication protocol used by various components)
+- I2C: Inter-Integrated Circuit (a different communication protocol used by various components)
