@@ -24,7 +24,7 @@ The `include` folder contains the header files for the sensor interfaces
 
 The `test` folder contains tests for the sensors, but needs work.
 
-[~~`src/StateTest`~~]() contains code related to testing the state estimation system.
+[~~`src/StateTest`~~](StateTest) contains code related to testing the state estimation system.
 
 ## Flight Computer
 The flight computer is the brain of the avionics system. It is responsible for collecting data from the sensors, logging that data, and transmitting it to the ground station.
@@ -32,33 +32,33 @@ The flight computer is the brain of the avionics system. It is responsible for c
 ### Code:
 You can see our current implementation of each sensor by following the links to their interfaces. See also [Avionics Equipment](Avionics-Equip).
 
-- [~~`Sensor.h`~~]() - The Sensor interface.
-  - [~~`GPS.h`~~]() - The GPS interface.
-  - [~~`IMU.h`~~]() - The IMU interface.
-  - [~~`Barometer.h`~~]() - The Barometer interface.
-  - [~~`RTC.h`~~]() - The RTC interface (unused).
+- [~~`Sensor.h`~~](Sensor-Interface) - The Sensor interface.
+  - [~~`GPS.h`~~](GPS-Interface) - The GPS interface.
+  - [~~`IMU.h`~~](IMU-Interface) - The IMU interface.
+  - [~~`Barometer.h`~~](Barometer-Interface) - The Barometer interface.
+  - [~~`RTC.h`~~](RTC-Interface) - The RTC interface (unused).
 
-- [~~`Radio.h`~~]() - The Radio interface.
+- [~~`Radio.h`~~](Radio-Interface) - The Radio interface.
 
-- [~~`State.h`~~]() - The State estimation system.
+- [~~`State.h`~~](State) - The State estimation system.
 
-- [~~`main.cpp`~~]() - The main file for the flight computer.
+- [~~`main.cpp`~~](Main) - The main file for the flight computer.
 
-- [~~`platformio.ini`~~]() - The PlatformIO configuration file.
+- [~~`platformio.ini`~~](Platformio-ini) - The PlatformIO configuration file.
 
-- [~~`StateTest.cpp`~~]() - The State estimation system test file.
-  - [~~`SendData.py`~~]() - A Python script to send data during testing.
-  - [~~`Fake[Sensor].h`~~]() - Fake sensor implementations for testing.
+- [~~`StateTest.cpp`~~](StateTest) - The State estimation system test file.
+  - [~~`SendData.py`~~](SendData) - A Python script to send data during testing.
+  - [~~`Fake[Sensor].h`~~](FakeSensor) - Fake sensor implementations for testing.
 
 ### Hardware:
 Files are located at `Spaceport/23-24/PCBs/Unified Board`. The other files are no longer in use. (see [~~Master Board~~](Master-Board))
-- [~~`Unified Board`~~]() - Our custom-designed and -built PCB that the Flight computer and sensors are mounted to.
-- [~~`Teensy 4.1`~~]() - Our flight computer of choice. A highly capable Arduino-based board.
-- [~~`STM32`~~]() - Our in-progress Teensy replacement.
+- [~~`Unified Board`~~](Unified-Board) - Our custom-designed and -built PCB that the Flight computer and sensors are mounted to.
+- [~~`Teensy 4.1`~~](Teensy-4.1) - Our flight computer of choice. A highly capable Arduino-based board.
+- [~~`STM32`~~](STM32) - Our in-progress Teensy replacement.
 
 ## Ground Station
 The ground station is the interface between the flight computer and the user. It is responsible for receiving data from the flight computer, and displaying it on a nice UI. It uses an Arduino to receive data and passes that data to a computer via serial. See [~~Ground Station~~](Ground-Station) for more information.
-- [~~`Arduino Uno`~~]() - The microcontroller currently used in the ground station.
+- [~~`Arduino Uno`~~](Arduino-Uno) - The microcontroller currently used in the ground station.
 
 ## Live Video Streaming
 We are currently working on implementing live video streaming from the rocket to the ground station. This will be done using a Raspberry Pi and a camera module. See [~~Live Video Streaming~~](Live-Video-Streaming) for more information.
