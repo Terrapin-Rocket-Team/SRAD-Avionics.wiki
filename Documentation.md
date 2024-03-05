@@ -32,10 +32,10 @@ The flight computer is the brain of the avionics system. It is responsible for c
 ### Code:
 You can see our current implementation of each sensor by following the links to their interfaces. See also [Avionics Equipment](Avionics-Equip).
 
-- [~~`Sensor.h`~~](Sensor-Interface) - The Sensor interface.
-  - [~~`GPS.h`~~](GPS-Interface) - The GPS interface.
-  - [~~`IMU.h`~~](IMU-Interface) - The IMU interface.
-  - [~~`Barometer.h`~~](Barometer-Interface) - The Barometer interface.
+- [`Sensor.h`](Sensor-Interface) - The Sensor interface.
+  - [`GPS.h`](GPS-Interface) - The GPS interface.
+  - [`IMU.h`](IMU-Interface) - The IMU interface.
+  - [`Barometer.h`](Barometer-Interface) - The Barometer interface.
   - [~~`RTC.h`~~](RTC-Interface) - The RTC interface (unused).
 
 - [~~`Radio.h`~~](Radio-Interface) - The Radio interface.
