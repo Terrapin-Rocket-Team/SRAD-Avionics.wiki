@@ -11,11 +11,16 @@ Look [~~here~~](Install-PlatformIO) for information about how to run code on the
 
 The flight computer code can be found under `Spaceport/23-24/Code/Teensy-based Avionics/`.
 
-All sensor implementations, main, and the State is stored in the `src` folder.
+All sensor implementations, main, and the State are stored in the `src` folder.
 
 The `lib` folder contains some libraries used in the project, both custom written and third-party.
+- [~~RecordData~~](RecordData) - A mostly custom library for recording data to the SD card.
+- [~~RadioHead~~](RadioHead) - A third-party library for transmitting data over the radio.
+- [~~AbhiKalmanFilter~~](AbhiKalmanFilter) - A library written by Abhi Senthilkumar for implementing Kalman filtering.
+- [~~MatrixMult~~](MatrixMult) - Another library written by Abhi that is used by the Kalman filter to do matrix operations.
+- [~~imumaths~~](imumaths) - A third-party library by Adafruit for doing math with IMU data. Includes a vector class used throughout the code.
 
-The `include` folder contains the header files for the sensors.
+The `include` folder contains the header files for the sensor interfaces
 
 The `test` folder contains tests for the sensors, but needs work.
 
