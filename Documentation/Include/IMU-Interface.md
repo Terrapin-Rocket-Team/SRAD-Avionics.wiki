@@ -18,7 +18,7 @@ Some important ideas to note:
 ## See Also
 - [`Sensor.h`](Sensor-Interface) - The Sensor interface.
 - [`imuMaths`](imumaths) - The Adafruit library used for vector math and storage.
-- [`State`](State) - The State estimation system.
+- [`State.h`](State) - The State estimation system.
 
 ## About IMUs
 An Inertial Measurement Unit (IMU) is a sensor that measures the acceleration and orientation of an object. It is used to determine the orientation of the object in space. Our current IMU is the [`BNO055`](BNO055), which is a 9-DOF (Degrees of Freedom) sensor that includes an accelerometer, gyroscope, and magnetometer. It is capable of fusing the data from these sensors to provide a more accurate orientation estimate than any one sensor could provide on its own. It may be interchangeably referred to as an accelerometer, gyroscope, or magnetometer, depending on the context.

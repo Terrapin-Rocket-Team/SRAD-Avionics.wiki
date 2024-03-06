@@ -14,7 +14,7 @@ The flight computer code can be found under `Spaceport/23-24/Code/Teensy-based A
 All sensor implementations, main, and the State are stored in the `src` folder.
 
 The `lib` folder contains some libraries used in the project, both custom written and third-party.
-- [~~RecordData~~](RecordData) - A mostly custom library for recording data to the SD card.
+- [RecordData](RecordData) - A mostly custom library for recording data to the SD card.
 - [~~RadioHead~~](RadioHead) - A third-party library for transmitting data over the radio.
 - [~~AbhiKalmanFilter~~](AbhiKalmanFilter) - A library written by Abhi Senthilkumar for implementing Kalman filtering.
 - [~~MatrixMult~~](MatrixMult) - Another library written by Abhi that is used by the Kalman filter to do matrix operations.

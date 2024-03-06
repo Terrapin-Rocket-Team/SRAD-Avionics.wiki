@@ -37,4 +37,4 @@ Some important ideas to note:
 - [`Barometer.h`](Barometer-Interface) - The Barometer interface.
 - [`RTC.h`](RTC-Interface) - The RTC interface (unused).
 - [`Radio.h`](Radio-Interface) - The Radio interface (not actually considered a sensor).
-- [`State`](State) - The State estimation system.
+- [`State.h`](State) - The State estimation system.

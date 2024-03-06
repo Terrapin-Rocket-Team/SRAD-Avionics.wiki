@@ -43,7 +43,7 @@ The `FlightData` file is named `[FlightNumber]_FlightData.csv` and the `Log` fil
 
 Here's an example of how to use the library to record flight data:
 ```cpp
-recordFlightData("This is a test of the flight data recording system.");
+recordFlightData(state.getDataString());
 ```
 
 That's it! Very easy. 
@@ -67,7 +67,7 @@ BOTH
 TO_USB
 TO_FILE
 ```
-These are used to determine where to send the log message. It has a default value of `BOTH`.
+`Dest` is used to determine where to send the log message. It has a default value of `BOTH`.
 
 Here's an example of how to use the library to record log data:
 ```cpp
@@ -126,12 +126,12 @@ PSRAM stands for Pseudo Static Random Access Memory. It is a type of volatile me
 
 `PSRAM.cpp` copies data character-by-character to the PSRAM. It stores the starting and ending location of the entire block of PSRAM, as well as a cursor to the end of the FlightData and the start of the Log data. When writing, it increments the FlightData cursor and decrements the Log data cursor, as appropriate. In this way, the two files grow towards each other.
 
-When the data is ready to be dumped to the SD card, there are two methods used. The FlightData, being stored at the beginning and in-order, is simply fed straight to the SD card. The Log data, on the other hand, is stored in reverse order at the end of the PSRAM. To write this data, it is copied into a 2048 byte buffer (a multiple of 512, which is the block size of the SD card) and then written to the SD card. This is done in a loop until all the data is written.
+When the data is ready to be dumped to the SD card, there are two methods used. The FlightData, being stored at the beginning and in-order, is simply fed straight to the SD card. The Log data, on the other hand, is stored in reverse order at the end of the PSRAM. To write this data, it is copied into a 2048 byte buffer (a multiple of 512, which is the block size of the SD card), reversed as it's buffered, and then written to the SD card. This is done in a loop until all the data is written.
 
-There is also a `getFreeSpace()` that will let a user know how much space is left. Because of the large amount of space on PSRAM, we do not currently include checks for running out of space. This is expected to be added in the future.
+There is also a `getFreeSpace()` methd that will let a user know how much space is left. Because of the large amount of space on PSRAM, we do not currently include checks for running out of space. This is expected to be added in the future.
 
 
-[`sdCard.cpp`](https://github.com/Terrapin-Rocket-Team/SRAD_Avionics/blob/main/Spaceport/23-24/Code/Teensy-Based%20Avionics/lib/RecordData/sdCard.cpp) is a simple class to interface with the SD card. It decides on what to name the data files and writes to them. [`sdCard.h`](https://github.com/Terrapin-Rocket-Team/SRAD_Avionics/blob/main/Spaceport/23-24/Code/Teensy-Based%20Avionics/lib/RecordData/sdCard.h) has a dependency on `SdFat.h`, which is a third-party library that actually interfaces with the SD card over SPI.
+[`sdCard.cpp`](https://github.com/Terrapin-Rocket-Team/SRAD_Avionics/blob/main/Spaceport/23-24/Code/Teensy-Based%20Avionics/lib/RecordData/sdCard.cpp) is a simple class to interface with the SD card. It decides on what to name the data files and writes to them. [`sdCard.h`](https://github.com/Terrapin-Rocket-Team/SRAD_Avionics/blob/main/Spaceport/23-24/Code/Teensy-Based%20Avionics/lib/RecordData/sdCard.h) has a dependency on `SdFat.h`, which is the third-party library that actually interfaces with the SD card over SPI.
 
 ---
 

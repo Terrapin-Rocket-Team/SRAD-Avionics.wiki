@@ -19,7 +19,7 @@ Some important ideas to note:
 ## See Also
 - [`Sensor.h`](Sensor-Interface) - The Sensor interface.
 - [`imuMaths`](imumaths) - The Adafruit library used for vector math and storage.
-- [`State`](State) - The State estimation system.
+- [`State.h`](State) - The State estimation system.
 
 ## About RTCs
 A Real-Time Clock (RTC) is a computer clock that keeps track of the current time. It is used to provide accurate time readings to the flight computer. Our current RTC is the [`DS3231`](DS3231), which is a highly accurate RTC module that can provide time readings accurate to within a few seconds per year. The RTC is used to provide an accurate time reference for the flight computer, which is important for logging data and for time-sensitive operations.

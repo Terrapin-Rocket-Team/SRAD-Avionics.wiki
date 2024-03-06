@@ -16,7 +16,7 @@ Some important ideas to note:
 
 ## See Also
 - [`Sensor.h`](Sensor-Interface) - The Sensor interface.
-- [`State`](State) - The State estimation system.
+- [`State.h`](State) - The State estimation system.
 
 ## About Barometers
 In our use case, a barometer is a sensor that measures atmospheric pressure. This can be used to determine altitude, as the pressure decreases with increasing altitude. The barometer we use is the [`BMP390`](BMP390), which is a high-precision sensor that can accurately measure altitude and temperature. The sensor is used in conjunction with the GPS to provide a more accurate and faster-responding altitude estimate than the GPS alone could provide.
