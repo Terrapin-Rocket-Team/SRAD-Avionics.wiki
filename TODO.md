@@ -27,7 +27,6 @@ These are all the sensors and boards we use in the project. They should include 
 
 ---
 
-- [RecordData](RecordData)
 - [RadioHead](RadioHead)
 - [AbhiKalmanFilter](AbhiKalmanFilter)
 - [MatrixMult](MatrixMult)
@@ -37,11 +36,6 @@ These are all the libraries we use in the project. They should include informati
 
 ---
 
-- [Sensor.h](Sensor)
-    - [GPS.h](GPS)
-    - [IMU.h](IMU)
-    - [Barometer.h](Barometer)
-    - [RTC.h](RTC)
 - [Radio.h](Radio)
 - [State.h](State)
 - [main.cpp](Main)
