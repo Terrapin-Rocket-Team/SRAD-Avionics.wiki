@@ -44,7 +44,7 @@ These are all the libraries we use in the project. They should include informati
     - [SendData.py](SendData)
     - [Fake[Sensor].h](FakeSensor)
 
-These are the bread-and-butter files of the project. They should include information about what they do and how to use them. Some of them should include information both about how hte internals and each method works, as well as information that only external users would want to know, as a sort of API documentation.
+These are the bread-and-butter files of the project. They should include information about what they do and how to use them. Some of them should include information both about how the internals and each method works, as well as information that only external users would want to know, as a sort of API documentation.
 
 ---
 
