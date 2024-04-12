@@ -8,7 +8,7 @@ This page will split into two describing both how to use it and how it works.
 There is an important "gotcha" detailed [at the end of "How to Use"](#note). ***Do not skip it.*** You have been warned.
 
 ## How to Use
-Before starting, make sure you've initialized both the SD card and the PSRAM. This is done in the `setup()` function of the main file. `PSRAM` is an object while the SD card is not. Here's an example of how to do initialize them:
+Before starting, make sure you've initialized both the SD card and the PSRAM. This is done in the `setup()` function of the main file. `PSRAM` is an object while the SD card is not. The library *relies* on there being a PSRAM pointer named `ram` defined in main in order to function properly. Here's an example of how to do initialize both the SD card and PSRAM:
 
 ```cpp
 
