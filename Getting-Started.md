@@ -15,22 +15,22 @@ If you are new to TRT and/or new to PCB design or CAD work, start [~~here~~](mar
 If you know how to use that software but need help navigating `git` or GitHub, go [~~here~~](Github.com).
 
 ## Helpful Acronyms
-- VSCode: Visual Studio Code
-- PIO: PlatformIO
-- FC: Flight Computer
-- IMU: Inertial Measurement Unit (a fancy accelerometer)
-- GPS: Global Positioning System
-- PCB: Printed Circuit Board
-- CAD: Computer Aided Design
-- RTC: Real Time Clock (a very accurate clock)
-- SI: International System of Units (meters, kilograms, seconds, etc.)
 - APRS: Automatic Packet Reporting System (a radio telemetry system)
-- TRT: Terrapin Rocket Team
-- TRAv: TRT Avionics (I'm making this one up because I'm tired of typing "Avionics subteam")
-- SRAD: Student Researched and Developed (our Spaceport America Cup rocket category)
-- SAC: Spaceport America Cup (the competition we go to every year)
-- MC or uC: Microcontroller (the brain of the flight computer)
-- PSRAM: Pseudo Static Random Access Memory (a type of volatile memory that is very fast)
-- SD: Secure Digital (a type of memory card)
-- SPI: Serial Peripheral Interface (a communication protocol used by various components)
+- CAD: Computer Aided Design
+- FC: Flight Computer
+- GPS: Global Positioning System
 - I2C: Inter-Integrated Circuit (a different communication protocol used by various components)
+- IMU: Inertial Measurement Unit (a fancy accelerometer)
+- MC or uC: Microcontroller (the brain of the flight computer)
+- PCB: Printed Circuit Board
+- PIO: PlatformIO
+- PSRAM: Pseudo Static Random Access Memory (a type of volatile memory that is very fast)
+- RTC: Real Time Clock (a very accurate clock)
+- SAC: Spaceport America Cup (the competition we go to every year)
+- SD: Secure Digital (a type of memory card)
+- SI: International System of Units (meters, kilograms, seconds, etc.)
+- SPI: Serial Peripheral Interface (a communication protocol used by various components)
+- SRAD: Student Researched and Developed (our Spaceport America Cup rocket category)
+- TRAv: TRT Avionics (I'm making this one up because I'm tired of typing "Avionics subteam")
+- TRT: Terrapin Rocket Team
+- VSCode: Visual Studio Code

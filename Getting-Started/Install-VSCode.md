@@ -1,7 +1,7 @@
 [Home](Home)/[Getting Started](Getting-Started)/Install VSCode
 
 # Install Visual Studio Code (VSCode)
-The installation process is quite easy, as is using it. Once you have installed this, [install PlatformIO](Install-PlatformIO) and read about [running the FC code](Run-PIO-Code).
+Installing VSCode is quite easy, as is using it. Once you have it installed, [install PlatformIO](Install-PlatformIO) and read about [running the FC code](Run-PIO-Code).
 
 ## Installation
 1. [Download VSCode](https://code.visualstudio.com/download).
