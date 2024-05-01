@@ -1,5 +1,9 @@
 [Home](Home)/Documentation
 
+## TODO:
+
+- Rework organization to futher separate out general "Code" from specifically "FC Code".
+
 # Documentation
 This is the documentation for the SRAD Avionics platform. It is intended to be a comprehensive guide to the systems and tools we use to develop our avionics systems. This includes the flight computer, ground station, and any other systems we develop.
 
@@ -26,6 +30,8 @@ The `test` folder contains tests for the sensors, but needs work.
 
 [~~`src/StateTest`~~](StateTest) contains code related to testing the state estimation system.
 
+### Hardware:
+Most of the PCB and CAD files are located in the `PCB` and `CAD` folders, respectively. 
 ## Flight Computer
 The flight computer is the brain of the avionics system. It is responsible for collecting data from the sensors, logging that data, and transmitting it to the ground station.
 
