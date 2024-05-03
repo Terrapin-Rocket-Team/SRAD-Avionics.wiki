@@ -21,25 +21,22 @@ These should be guides to setting up the Avionics subteam's development environm
 - [BMP380](BMP380)
 - [RFM69HCW](RFM69HCW)
 - [DS3231](DS3231)
-- [Master Board](Master-Board) (include why it was retired)
+- [Master Board](Master-Board) (include why it was retired) - Varun?
 
 These are all the sensors and boards we use in the project. They should include spec sheets and information about how they are used in the project.
 
 ---
 
-- [RadioHead](RadioHead)
-- [AbhiKalmanFilter](AbhiKalmanFilter)
-- [MatrixMult](MatrixMult)
-- [imumaths](imumaths)
+- [RadioHead](RadioHead) - Joseph?
 
 These are all the libraries we use in the project. They should include information about what they do and how to use them.
 
 ---
 
 - [Radio.h](Radio)
-- [State.h](State)
+- [State.h](State) - Started
 - [main.cpp](Main)
-- [platformio.ini](Platformio-ini)
+- [platformio.ini](Platformio-ini) - Started
 - [StateTest.cpp](StateTest)
     - [SendData.py](SendData)
     - [Fake[Sensor].h](FakeSensor)
@@ -56,7 +53,7 @@ These are the other parts of the project. They should include information about 
 
 ---
 
-- [Getting Started with Code If New](Getting-Started-If-New)
+- [Getting Started with Code If New](Getting-Started-If-New) - Started
 - [Getting Started with Code If Experienced](Getting-Started-If-Experienced)
 - [Getting Started with Hardware](Getting-Started-Hardware)
 - [Getting Started with Git](Getting-Started-Git)

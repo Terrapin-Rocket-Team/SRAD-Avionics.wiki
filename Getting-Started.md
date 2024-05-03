@@ -17,9 +17,10 @@ If you know how to use that software but need help navigating `git` or GitHub, g
 ## Helpful Acronyms
 - APRS: Automatic Packet Reporting System (a radio telemetry system)
 - CAD: Computer Aided Design
+- COTS: Commercial Off-The-Shelf (as opposed to SRAD)
 - FC: Flight Computer
 - GPS: Global Positioning System
-- I2C: Inter-Integrated Circuit (a different communication protocol used by various components)
+- I2C: Inter-Integrated Circuit (a communication protocol used by various components)
 - IMU: Inertial Measurement Unit (a fancy accelerometer)
 - MC or uC: Microcontroller (the brain of the flight computer)
 - PCB: Printed Circuit Board
@@ -29,8 +30,8 @@ If you know how to use that software but need help navigating `git` or GitHub, g
 - SAC: Spaceport America Cup (the competition we go to every year)
 - SD: Secure Digital (a type of memory card)
 - SI: International System of Units (meters, kilograms, seconds, etc.)
-- SPI: Serial Peripheral Interface (a communication protocol used by various components)
-- SRAD: Student Researched and Developed (our Spaceport America Cup rocket category)
+- SPI: Serial Peripheral Interface (a different communication protocol used by various components)
+- SRAD: Student Researched and Developed (our Spaceport America Cup rocket category, as opposed to COTS)
 - TRAv: TRT Avionics (I'm making this one up because I'm tired of typing "Avionics subteam")
 - TRT: Terrapin Rocket Team
 - VSCode: Visual Studio Code
