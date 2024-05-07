@@ -3,7 +3,7 @@
 # Getting Started
 For information about our setup and standards, see the [Avionics Setup](Avionics-Setup) page.
 ## Getting Started with Code
-If you are new to TRT and/or new to coding for Arduino/Embedded Systems, start [~~here~~](google.com).
+If you are new to TRT and/or new to coding for Arduino/Embedded Systems, start [here](Getting-Started-If-New).
 
 If you are coming from another subteam, and are familiar with C++, start [~~here~~](apple.com).
 
