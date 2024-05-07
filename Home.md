@@ -4,12 +4,18 @@ This will become the new home for up-to-date documentation, tutorials, and infor
 
 More information will come as documentation is added. Please feel free to contribute if you can.
 
+A note on using this wiki:
+
+- The wiki is organized in a tree structure. The path to a page is shown at the top of the page.
+- Ignore the 'pages' sidebar. Unless you know what page you are looking for, it is not organized in a way that is helpful (a limitation of the wiki system).
+- If you are new, start in the [General Overview](General-Overview) section before moving into the [Getting Started](Getting-Started) section.
+
  ### ***A ~~crossed out~~ link on any page indicates that page has not yet been written.***
 
 ---
 
 ### [General Overview](General-Overview)
-Our mission and important information about the Avionics subteam.
+Our mission and general information about the Avionics subteam.
 
 ---
 
@@ -18,7 +24,7 @@ Information about how to get started working with us. For both new and experienc
 
 ---
 
-### [Avionics-specific Equipment Information](Avionics-Equip)
+### [Avionics-Specific Equipment Information](Avionics-Equip)
 A list of the equipment we use and have used in the past.
 
 ---

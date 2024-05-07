@@ -2,6 +2,8 @@
 
 # The State Class ([`State.h`](https://github.com/Terrapin-Rocket-Team/SRAD_Avionics/blob/main/Spaceport/23-24/Code/Teensy-Based%20Avionics/src/State.h))
 
+### Note: This class is expected to be heavily rewritten for the 24/25 year. If this notice is still here, then the information here may be out of date.
+
 The `State` class is designed to hold information about the *position*, *velocity*, *acceleration*, *orientation*, *stage*, and *time* of the rocket. This is collectively referred to as the "state" of the rocket. The class is updated by `main.cpp` at 10hz, which causes it to query various sensors, fuse the data together as necessary, and update internal variables. It then updates a string with all the data we wish to record, and uses the `RecordData` library to save it.
 
 The flow of the class is as follows:

@@ -33,10 +33,9 @@ These are all the libraries we use in the project. They should include informati
 
 ---
 
-- [Radio.h](Radio)
+- [Radio.h](Radio) - Joseph?
 - [State.h](State) - Started
 - [main.cpp](Main)
-- [platformio.ini](Platformio-ini) - Started
 - [StateTest.cpp](StateTest)
     - [SendData.py](SendData)
     - [Fake[Sensor].h](FakeSensor)
