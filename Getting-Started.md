@@ -42,6 +42,7 @@ If you know how to use that software but need help navigating `git` or GitHub, g
 - **Avionics**: The electronics and software that control a plane or rocket. In our case, it only records telemetry data, and does not control the rocket's flight.
 
 - **Bus**: The hardware that allows multiple devices to communicate with each other.
+- **COM Port**: Short for Communication Port. Almost always refers to a USB port on a computer.
 - **Flight Computer**: The microcontroller and associated sensors that record telemetry data.
 - **Git**: A version control system that allows multiple people to work on the same codebase.
 - **Ground Station**: The computer and radio that receives telemetry data from the flight computer.
