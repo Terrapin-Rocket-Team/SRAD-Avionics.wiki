@@ -30,7 +30,7 @@ The `include` folder contains the header files for the sensor interfaces.
 
 The `test` folder contains tests for the sensors, but needs work.
 
-[~~`src/StateTest`~~](StateTest) contains code related to testing the state estimation system.
+[`src/StateTest`](StateTest) contains code related to testing the state estimation system.
 
 ### Hardware:
 Most of the PCB and CAD files are located in the `PCB` and `CAD` folders, respectively. 
@@ -48,17 +48,16 @@ You can see our current implementation of each sensor by following the links to 
 
 - [~~`Radio.h`~~](Radio-Interface) - The Radio interface.
 
-- [~~`State.h`~~](State) - The State estimation system.
+- [`State.h`](State) - The State estimation system.
 
-- [~~`main.cpp`~~](Main) - The main file for the flight computer.
+- [`main.cpp`](Main) - The main file for the flight computer.
 
-- [~~`platformio.ini`~~](Platformio-ini) - The PlatformIO configuration file.
+- [`platformio.ini`](Platformio-ini) - The PlatformIO configuration file.
 
-- [~~`StateTest.cpp`~~](StateTest) - The State estimation system test file.
-  - [~~`SendData.py`~~](SendData) - A Python script to send data during testing.
-  - [~~`Fake[Sensor].h`~~](FakeSensor) - Fake sensor implementations for testing.
+- [`StateTest.cpp`](StateTest) - The State estimation system test file.
+  - [`SendData.py`](SendData) - A Python script to send data during testing.
 
-Look [~~here~~](Install-PlatformIO) for information about how to run code on the flight computer.
+Look [~~here~~](Run-PIO-Code) for information about how to run code on the flight computer.
 
 ### Hardware:
 Files are located at `Spaceport/23-24/PCBs/Unified Board`. The other files are no longer in use. (see [~~Master Board~~](Master-Board))
