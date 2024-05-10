@@ -13,4 +13,9 @@ The back of the Unified Board. Note the terminal for a backup battery.
 ![Unified Board Colored](Equipment/unified-board-colored.png)
 The board with major components highlighted and labeled.
 
+<figure>
+  <img src="Equipment/unified-board-front.png" alt="Unified Board Front">
+  <figcaption>The fully assembled Unified Board.</figcaption>
+</figure>
+
 The board was designed in KiCad and ordered unsoldered from JLCPCB. The board was then soldered by hand by the Avionics team. It replaces the [Master Board](Master-Board) from previous years.
