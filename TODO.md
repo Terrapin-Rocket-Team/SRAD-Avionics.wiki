@@ -5,6 +5,7 @@ These are pages that need to be created or updated. If you are looking for somet
 
 - [Install VSCode](Install-VSCode)
 - [Install PlatformIO](Install-PlatformIO)
+- [Run PIO Code](Run-PIO-Code)
 - [Install KiCad](Install-KiCad)
 - [Install SolidWorks](Install-SolidWorks)
 - [Install GitHub Desktop](Install-GitHub-Desktop)
@@ -47,7 +48,6 @@ These are the other parts of the project. They should include information about 
 
 ---
 
-- [Getting Started with Code If New](Getting-Started-If-New) - Started
 - [Getting Started with Code If Experienced](Getting-Started-If-Experienced)
 - [Getting Started with Hardware](Getting-Started-Hardware)
 - [Getting Started with Git](Getting-Started-Git)
