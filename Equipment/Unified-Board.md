@@ -14,7 +14,7 @@ The back of the Unified Board. Note the terminal for a backup battery.
 The board with major components highlighted and labeled.
 
 <figure>
-  <img src="Equipment/unified-board-front.png" alt="Unified Board Front">
+  <img src="Equipment/unified-board-front.png" alt="Unified Board Front" width="100" height="100">
   <figcaption>The fully assembled Unified Board.</figcaption>
 </figure>
 
