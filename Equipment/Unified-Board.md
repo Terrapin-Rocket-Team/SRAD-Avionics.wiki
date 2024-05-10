@@ -4,15 +4,15 @@
 
 The Unified Board is a custom-designed PCB that has the uC, sensors, and radios all on one board. It is designed to be the main board for the SRAD Avionics platform. It includes space for a Teensy and an RFM69HCW radio. The sensors and a number of supporting resistors and capacitors are soldered onto the board. There is also space for breakout connections for external components should they be needed.
 
-<img src="Equipment/unified-board-front.png" alt="Unified Board Front" max-width="70%" height="auto" align="center">
+<img src="Equipment/unified-board-front.png" alt="Unified Board Front" width="70%" height="auto" align="center">
 
 ##### The fully assembled Unified Board.
 
-<img src="Equipment/unified-board-back.jpg" alt="Unified Board Back" max-width="80%" height="auto" align="center">
+<img src="Equipment/unified-board-back.jpg" alt="Unified Board Back" width="80%" height="auto" align="center">
 
 ##### The back of the Unified Board. Note the terminal for a backup battery.
 
-<img src="Equipment/unified-board-colored.png" alt="Unified Board Colored" max-width="60%" height="auto" align="center">
+<img src="Equipment/unified-board-colored.png" alt="Unified Board Colored" width="60%" height="auto" align="center">
 
 ##### The board with major components highlighted and labeled.
 
