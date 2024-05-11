@@ -16,3 +16,8 @@ microSD
 datasheet
 Sensortec
 Adafruit
+ublox
+u-blox
+SparkFun
+GLONASS
+Beidou

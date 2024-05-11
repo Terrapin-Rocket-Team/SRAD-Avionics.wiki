@@ -11,19 +11,19 @@ We use the [SparkFun u-blox GNSS v3](https://github.com/sparkfun/SparkFun_u-blox
 ### _**Note**: The Pin 1 indicator on the MAX-M10s is the red dot around the 'u' in 'ublox' on the sticker. Do not go by text direction._
 
 
-<img src="Images/max-highlighted.png" alt="MAX-M10s" width=60% />
+<img src="Equipment/Images/max-highlighted.png" alt="MAX-M10s" width=60% />
 
 ###### The [Unified Board](Unified-Board) with the MAX-M10s circled. The antenna for the GPS is the beige square in the middle of the board.
 
 ---
 
-<img src="Images/max-pin-desc.png" alt="MAX-M10s Pin Descriptions" width=60% />
+<img src="Equipment/Images/max-pin-desc.png" alt="MAX-M10s Pin Descriptions" width=60% />
 
 ###### The pin descriptions for the MAX-M10s. Taken from page 9 of the datasheet.
 
 ---
 
-<img src="Images/max-pinout.png" alt="MAX-M10s Pinout Diagram" width=60% />
+<img src="Equipment/Images/max-pinout.png" alt="MAX-M10s Pinout Diagram" width=60% />
 
 ###### The pinout diagram for the MAX-M10s. Taken from page 9 of the datasheet.
 

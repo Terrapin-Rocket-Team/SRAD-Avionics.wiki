@@ -18,6 +18,12 @@ If you are interested in joining a specific subteam, please join that subteam's 
 ## The Avionics Subteam
 Our team researches and develops the main telemetry system for the competition rocket. This includes a flight computer (FC), sensors, and radio system. We also develop the ground station software and hardware. 
 
+<img src="Equipment/Images/unified-board-front.png" alt="Avionics Flight Computer" width="60%" height="auto">
+
+###### Our custom-designed flight computer, the [Unified Board](Unified-Board).
+
+---
+
 #### Current Features
 - GPS tracking
 - Radio telemetry

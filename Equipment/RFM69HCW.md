@@ -2,4 +2,4 @@
 
 # RFM69HCW
 
-### TODO - Jospeh?
+### TODO - Joseph?
