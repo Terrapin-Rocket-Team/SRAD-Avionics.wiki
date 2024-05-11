@@ -35,6 +35,6 @@ Some important ideas to note:
 - [`GPS.h`](GPS-Interface) - The GPS interface.
 - [`IMU.h`](IMU-Interface) - The IMU interface.
 - [`Barometer.h`](Barometer-Interface) - The Barometer interface.
-- [`RTC.h`](RTC-Interface) - The RTC interface (unused).
-- [`Radio.h`](Radio-Interface) - The Radio interface (not actually considered a sensor).
+- [~~`RTC.h`~~](RTC-Interface) - The RTC interface (unused).
+- [~~`Radio.h`~~](Radio-Interface) - The Radio interface (not actually considered a sensor).
 - [`State.h`](State) - The State estimation system.

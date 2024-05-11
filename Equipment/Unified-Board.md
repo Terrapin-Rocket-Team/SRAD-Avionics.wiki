@@ -17,7 +17,7 @@ The Unified Board is a custom-designed PCB that has the uC, sensors, and radios 
 ###### The board with major components highlighted and labeled.
 ---
 
-The board was designed in KiCad and ordered unsoldered from JLCPCB. The board was then soldered by hand by the Avionics team. It replaces the [Master Board](Master-Board) from previous years.
+The board was designed in KiCad and ordered unsoldered from JLCPCB. The board was then soldered by hand by the Avionics team. It replaces the [~~Master Board~~](Master-Board) from previous years.
 
 <img src="Equipment/Images/unified-board-schematic.png" alt="Unified Board Schematic" width="60%" height="auto">
 
@@ -30,4 +30,4 @@ The board was designed in KiCad and ordered unsoldered from JLCPCB. The board wa
 - [BNO055](BNO055)
 - [BMP390](BMP390)
 - [MAX-M10s](MAX-M10s)
-- [Getting Started With Hardware](Getting-Started-Hardware)
+- [~~Getting Started With Hardware~~](Getting-Started-Hardware)

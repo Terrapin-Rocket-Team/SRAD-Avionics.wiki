@@ -13,12 +13,12 @@ Rather than list out all the functions here, I will refer you to the [header fil
 
 Some important ideas to note:
 - The `RTC` interface overrides the `getType()` and `getTypeString()` functions itself rather than leaving it to the fully derived implementation. This just makes it a bit easier to use.
-- The `RTC` class has a dependency on Adafruit's [`imumaths`](imumaths) library for vector math and storage. This is used to store time variables as `vector`s of `double`s. The library is included in the project, so you shouldn't need to worry about it.
+- The `RTC` class has a dependency on Adafruit's [~~`imumaths`~~](imumaths) library for vector math and storage. This is used to store time variables as `vector`s of `double`s. The library is included in the project, so you shouldn't need to worry about it.
 - The `RTC` class also has a dependency on the `RTClib` library for interfacing with the RTC module. As this class is unused, the library may or may not be currently included in the project.
 
 ## See Also
 - [`Sensor.h`](Sensor-Interface) - The Sensor interface.
-- [`imuMaths`](imumaths) - The Adafruit library used for vector math and storage.
+- [~~`imuMaths`~~](imumaths) - The Adafruit library used for vector math and storage.
 - [`State.h`](State) - The State estimation system.
 
 ## About RTCs

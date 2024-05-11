@@ -13,7 +13,7 @@ You need to have Python and the Python package `colorama` installed. If you don'
 
 ## How to use
 
-1. Switch your PlatformIO environment to `teensy41_TEST_STATE`. (See [Running Code on an Arduino](Run-PIO-Code)) This sets `StateTest.cpp` as the new main file and excludes the `main.cpp` file from the build.
+1. Switch your PlatformIO environment to `teensy41_TEST_STATE`. (See [~~Running Code on an Arduino~~](Run-PIO-Code)) This sets `StateTest.cpp` as the new main file and excludes the `main.cpp` file from the build.
 
 2. Upload the code to the FC without opening the serial monitor. The `SendData.py` script will be the serial monitor for you.
     - PlatformIO should indicate to you which COM port the Arduino is connected to. Update the `SendData.py` script with this information. (Don't forget to save it.)
@@ -44,6 +44,6 @@ During the loop, the State is updated as main would do, but the sensors given to
 ## See Also
 
 - [The `State` Class](State)
-- [The `KalmanFilter` Class](KalmanFilter)
-- [Run Code on Arduino](Run-PIO-Code)
+- [~~The `KalmanFilter` Class~~](KalmanFilter)
+- [~~Run Code on Arduino~~](Run-PIO-Code)
 - [`SendData.py` Script](SendData)

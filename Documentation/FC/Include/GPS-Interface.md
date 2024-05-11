@@ -13,11 +13,11 @@ Rather than list out all the functions here, I will refer you to the [header fil
 
 Some important ideas to note:
 - The `GPS` interface overrides the `getType()` and `getTypeString()` functions itself rather than leaving it to the fully derived implementation. This just makes it a bit easier to use.
-- The `GPS` class has a dependency on Adafruit's [`imumaths`](imumaths) library for vector math and storage. This is used to store position and velocity vectors. The library is included in the project, so you shouldn't need to worry about it.
+- The `GPS` class has a dependency on Adafruit's [~~`imumaths`~~](imumaths) library for vector math and storage. This is used to store position and velocity vectors. The library is included in the project, so you shouldn't need to worry about it.
 
 ## See Also
 - [`Sensor.h`](Sensor-Interface) - The Sensor interface.
-- [`imuMaths`](imumaths) - The Adafruit library used for vector math and storage.
+- [~~`imuMaths`~~](imumaths) - The Adafruit library used for vector math and storage.
 - [`State.h`](State) - The State estimation system.
 
 ## About GPSs
