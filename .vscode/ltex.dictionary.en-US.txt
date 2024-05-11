@@ -21,3 +21,5 @@ u-blox
 SparkFun
 GLONASS
 Beidou
+Enum
+enum
