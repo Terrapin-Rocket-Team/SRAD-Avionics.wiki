@@ -27,7 +27,7 @@ Install any of these by simply searching for them in the Extensions tab on the l
 - Others
 
 ## See Also
-- [~~Install PlatformIO~~](Install-PlatformIO)
+- [Install PlatformIO](Install-PlatformIO)
 - [~~Run the FC Code~~](Run-PIO-Code)
 - [Getting Started with Codebase If New](Getting-Started-If-New)
 - [~~Getting Started with Codebase If Experienced~~](Getting-Started-If-Experienced)

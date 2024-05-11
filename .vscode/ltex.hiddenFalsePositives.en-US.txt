@@ -2,3 +2,4 @@
 {"rule":"A_INSTALL","sentence":"^\\QThe Install PlatformIO page has more information about how to set up your environment to run the code on the Teensy.\\E$"}
 {"rule":"PASSED_PAST","sentence":"^\\QIt gets passed the kfilter object,\\E$"}
 {"rule":"PASSED_PAST","sentence":"^\\QIt gets passed the kfilter object, the time since the last update, the \"inputs\" (acceleration measurement), and the \"measurements\" (GPS and barometer data).\\E$"}
+{"rule":"EN_A_VS_AN","sentence":"^\\QThere is also an \\E(?:Dummy|Ina|Jimmy-)[0-9]+\\Q function that initializes the PSRAM.\\E$"}

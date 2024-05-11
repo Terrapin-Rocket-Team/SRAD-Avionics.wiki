@@ -4,7 +4,7 @@
 
 PlatformIO is a tool that allows you to compile and upload code to embedded systems. It is a must-have for working with the SRAD Avionics codebase. It is an extension for Visual Studio Code, so you will need to [have that installed first](Install-VSCode).
 
-There is more information about how to run our code specifcally [here](Run-PIO-Code).
+There is more information about how to run our code specifcally [~~here~~](Run-PIO-Code).
 
 ## Installation
 
@@ -34,8 +34,8 @@ PlatformIO is a powerful tool that can be a bit overwhelming at first. Here are 
 
 ## See Also
 
-- [~~Install VSCode~~](Install-VSCode)
+- [Install VSCode](Install-VSCode)
 - [~~Run the FC Code~~](Run-PIO-Code)
 - [Getting Started with Codebase If New](Getting-Started-If-New)
 - [~~Getting Started with Codebase If Experienced~~](Getting-Started-If-Experienced)
-- [Get Started with Git](Getting-Started-Git)
+- [~~Get Started with Git~~](Getting-Started-Git)

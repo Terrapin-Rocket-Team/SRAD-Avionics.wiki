@@ -6,8 +6,8 @@ This page is a guide to setting up the Avionics subteam's development environmen
 
 ## Coding Environment
 All current team members use Visual Studio Code (VSCode) with the PlatformIO extension for coding the flight computer. This is the recommended setup for new members. VSCode is more capable than the Arduino IDE, and PlatformIO is a more powerful and flexible (important for moving away from Arduino) build system than the Arduino IDE. It also integrates well with GitHub, which we use for version control. Besides PlatformIO, we recommend a number of other extensions, which are listed in the "[Install VSCode](Install-VSCode)" page.
-- [~~Install Visual Studio Code~~](Install-VSCode)
-- [~~Install PlatformIO~~](Install-PlatformIO)
+- [Install Visual Studio Code](Install-VSCode)
+- [Install PlatformIO](Install-PlatformIO)
 
 ## Hardware Environment
 We use KiCad for PCB design, and SolidWorks for all CAD work. We use GitHub for version control of our PCB designs. If you do not have a `git` client installed and do not plan on using VSCode, we recommend installing GitHub Desktop.
@@ -39,4 +39,4 @@ We use KiCad for PCB design, and SolidWorks for all CAD work. We use GitHub for 
 - Don't make it not good.
 
 ## See Also:
-- [~~Getting Started with Code If New~~](Getting-Started-If-New)
+- [Getting Started with Code If New](Getting-Started-If-New)

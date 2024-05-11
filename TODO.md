@@ -4,7 +4,6 @@
 These are pages that need to be created or updated. If you are looking for something to contribute, this is a good place to start.
 
 - [Install VSCode](Install-VSCode)
-- [~~Install PlatformIO~~](Install-PlatformIO)
 - [~~Run PIO Code~~](Run-PIO-Code)
 - [~~Install KiCad~~](Install-KiCad)
 - [~~Install SolidWorks~~](Install-SolidWorks)
@@ -36,7 +35,7 @@ These are the bread-and-butter files of the project. They should include informa
 ---
 
 - [~~Ground Station~~](Ground-Station) - Maybe written by Joseph or Varun?
-- [~~Arduino UNO~~](Arduino-Uno) - same as teensy page but for the UNO
+- [~~Arduino UNO~~](Arduino-Uno) - same as teensy page but for the UNO. Joseph?
 - [~~Live Video Streaming~~](Live-Video-Streaming) - Maybe written by Joseph or Varun?
 
 These are the other parts of the project. They should include information about what they do and how to use them.

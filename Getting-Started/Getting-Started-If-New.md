@@ -27,7 +27,7 @@ https://github.com/Terrapin-Rocket-Team/SRAD_Avionics.git
 
 ## Code Basics
 
-The code for the flight computer is written in C++ and is compiled using PlatformIO. It can be found under `Spaceport/23-24/Code/Teensy-based Avionics/`. The [~~Install PlatformIO~~](Install-PlatformIO) page has more information about how to set up your environment to run the code on the Teensy. This will be a general overview, but the [Documentation](Documentation) page has more detailed information.
+The code for the flight computer is written in C++ and is compiled using PlatformIO. It can be found under `Spaceport/23-24/Code/Teensy-based Avionics/`. The [Install PlatformIO](Install-PlatformIO) page has more information about how to set up your environment to run the code on the Teensy. This will be a general overview, but the [Documentation](Documentation) page has more detailed information.
 
 There are a number of main and auxiliary files that combine to make the flight computer work. [`main.cpp`](Main) is the entry point. It establishes the sensors and initializes everything. Every 100ms (10hz), it makes a call to the [`State`](State) object to update itself. `State` represents, perhaps unsurprisingly, the state of the rocket. It knows what stage it's in, where it is, and how fast it's going. As it updates itself with new data from the sensors, it logs that data to the SD card. Two times per second, `main` sends the latest update to the ground station via radio. There are also Sensor files, Testing files, Math files, and more.
 
@@ -73,7 +73,7 @@ If you have any questions, feel free to ask in the #avionics channel on Slack or
 - [~~Getting Started with Hardware~~](Getting-Started-Hardware)
 - [~~Git~~](Getting-Started-Git) intro
 - [Install VSCode](Install-VSCode)
-- [~~Install PlatformIO~~](Install-PlatformIO)
+- [Install PlatformIO](Install-PlatformIO)
 - [~~Run Code on an Arduino~~](Run-PIO-Code)
 - [~~C++~~](CPP) page
 ###
