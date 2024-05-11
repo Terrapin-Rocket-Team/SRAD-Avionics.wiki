@@ -4,7 +4,7 @@
 
 
 ## Overview
-This interface extends the [`Sensor`](Sensor-Interface) interface and is used to define the functions that all IMU sensors must implement. This includes functions to get the acceleration, orientation, and magentometer readings from the sensor. The `IMU` class is responsible for parsing the module's data into local variables. The [`State`](State) class then reads these variables to get the data.
+This interface extends the [`Sensor`](Sensor-Interface) interface and is used to define the functions that all IMU sensors must implement. This includes functions to get the acceleration, orientation, and magnetometer readings from the sensor. The `IMU` class is responsible for parsing the module's data into local variables. The [`State`](State) class then reads these variables to get the data.
 
 **Note:** The `getDataString()` and `getStaticDataString()` functions are expected to return heap-allocated `char*`s. This is because the [`State`](State) class is responsible for freeing the memory after the data is used. `getCsvHeader()` is expected to return a `char[]` as a string literal (i.e. Don't `delete[]` it).
 
@@ -17,7 +17,7 @@ Some important ideas to note:
 
 ## See Also
 - [`Sensor.h`](Sensor-Interface) - The Sensor interface.
-- [~~`imuMaths`~~](imumaths) - The Adafruit library used for vector math and storage.
+- [~~`imumaths`~~](imumaths) - The Adafruit library used for vector math and storage.
 - [`State.h`](State) - The State estimation system.
 
 ## About IMUs

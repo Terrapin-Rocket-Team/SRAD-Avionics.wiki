@@ -18,7 +18,7 @@ Some important ideas to note:
 
 ## See Also
 - [`Sensor.h`](Sensor-Interface) - The Sensor interface.
-- [~~`imuMaths`~~](imumaths) - The Adafruit library used for vector math and storage.
+- [~~`imumaths`~~](imumaths) - The Adafruit library used for vector math and storage.
 - [`State.h`](State) - The State estimation system.
 
 ## About RTCs

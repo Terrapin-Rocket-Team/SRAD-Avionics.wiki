@@ -1,2 +1,4 @@
 {"rule":"MORFOLOGIK_RULE_EN_US","sentence":"^\\QSPI: Serial Peripheral Interface (a different communication protocol used by various components)\nSRAD: Student Researched and Developed (our Spaceport America Cup rocket category, as opposed to COTS)\nTRAv: TRT Avionics (I'm making this one up because I'm tired of typing \"Avionics subteam\")\nTRT: Terrapin Rocket Team\nVSCode: Visual Studio Code\\E$"}
 {"rule":"A_INSTALL","sentence":"^\\QThe Install PlatformIO page has more information about how to set up your environment to run the code on the Teensy.\\E$"}
+{"rule":"PASSED_PAST","sentence":"^\\QIt gets passed the kfilter object,\\E$"}
+{"rule":"PASSED_PAST","sentence":"^\\QIt gets passed the kfilter object, the time since the last update, the \"inputs\" (acceleration measurement), and the \"measurements\" (GPS and barometer data).\\E$"}

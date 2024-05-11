@@ -1,8 +1,8 @@
 [Home](Home)/Documentation
 
-## TODO:
+### TODO:
 
-- Rework organization to futher separate out general "Code" from specifically "FC Code".
+- Rework organization to further separate out general "Code" from specifically "FC Code".
 
 # Documentation
 This is the documentation for the SRAD Avionics platform. It is intended to be a comprehensive guide to the systems and tools we use to develop our avionics systems. This includes the flight computer, ground station, and any other systems we develop.
@@ -23,7 +23,7 @@ All sensor implementations, `main`, and `State` are stored in the `src` folder.
 The `lib` folder contains some libraries used in the project, both custom written and third-party.
 - [RecordData](RecordData) - A mostly custom library for recording data to the SD card.
 - [~~RadioHead~~](RadioHead) - A third-party library for transmitting data over the radio.
-- [~~KalmanFilter~~](KalmanFilter) - A library written by Abhi Senthilkumar and Avinash Komarlingam for implementing Kalman filtering.
+- [~~KalmanFilter~~](Kalman-Filter) - A library written by Abhi Senthilkumar and Avi Komarlingam for implementing Kalman filtering.
 
 
 The `include` folder contains the header files for the sensor interfaces.
