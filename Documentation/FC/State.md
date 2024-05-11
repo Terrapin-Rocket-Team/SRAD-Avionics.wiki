@@ -10,7 +10,7 @@ The flow of the class is as follows:
 
 1. The class is instantiated during the `setup()` function of `main.cpp`.
 
-    - It is told whether it will record its own data (rather than relying on `main` to do it) and whether it will use a [~~Kalman Filter~~]() or not.
+    - It is told whether it will record its own data (rather than relying on `main` to do it) and whether it will use a [Kalman Filter](Kalman-Filter) or not.
 
 2. Also in `setup()`, the class is given pointers to the sensors it will use.
 
@@ -44,7 +44,7 @@ The flow of the class is as follows:
 
 ## See Also
 
-- [~~The `KalmanFilter` Class~~](KalmanFilter)
+- [~~The `KalmanFilter` Library~~](Kalman-Filter)
 - [The `StateTest` Class](StateTest)
 - [The `RecordData` Library](RecordData)
 - [The `main.cpp` File](Main)

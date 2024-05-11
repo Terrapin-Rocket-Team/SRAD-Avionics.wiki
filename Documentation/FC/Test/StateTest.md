@@ -44,6 +44,6 @@ During the loop, the State is updated as main would do, but the sensors given to
 ## See Also
 
 - [The `State` Class](State)
-- [~~The `KalmanFilter` Class~~](KalmanFilter)
+- [~~The `KalmanFilter` Library~~](Kalman-Filter)
 - [~~Run Code on Arduino~~](Run-PIO-Code)
 - [`SendData.py` Script](SendData)

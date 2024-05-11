@@ -27,4 +27,4 @@ It essentially opens the file and sends data one line at a time, waiting for a v
 
 - [The State Testing Class](StateTest)
 - [The `State` Class](State)
-- [~~The `KalmanFilter` Class~~](KalmanFilter)
+- [~~The `KalmanFilter` Library~~](Kalman-Filter)

@@ -10,6 +10,13 @@ To learn more about how a Kalman filter works, check out [this site](https://www
 
 The library was mostly written by Avi Komarlingam and Abhi Senthilkumar.
 
+
+<img src="Documentation/FC/Libraries/kalman-example.png" alt="Kalman Filter Example" width="60%"/>
+
+###### Example of the Kalman Filter (red) smooting noisy barometer data (blue). It's not perfect, and we continue to tune it to get better results.
+
+---
+
 ## Usage
 
 **Note:** The Kalman Filter has a support file that it needs to ho help it generate the proper matrices. When this page was written, that file was called `AprilFilter.h`. This file outlines the dynamic matrices that the Kalman filter uses to estimate the state of the rocket. It also handles iterating and initializing the filter. When you interact with the Kalman Filter, you will really be interacting with this class and letting it handle the rest.
