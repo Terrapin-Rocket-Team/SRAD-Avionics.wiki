@@ -6,4 +6,3 @@
 This is the file that tells the PlatformIO extension how to compile for each board so that it can include the proper libraries and system files.
 
 See [The PlatformIO docs](https://docs.platformio.org/en/latest/projectconf/index.html) for more information about which flags are available.
-
