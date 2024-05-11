@@ -5,7 +5,7 @@
 This page is a guide to setting up the Avionics subteam's development environment. It is intended for new members, but may be useful for experienced members as well.
 
 ## Coding Environment
-All current team members use Visual Studio Code (VSCode) with the PlatformIO extension for coding the flight computer. This is the recommended setup for new members. VSCode is more capable than the Arduino IDE, and PlatformIO is a more powerful and flexible (important for moving away from Arduino) build system than the Arduino IDE. It also integrates well with GitHub, which we use for version control. Besides PlatformIO, we recommend a number of other extensions, which are listed in the "[~~Install VSCode~~](Install-VSCode)" page.
+All current team members use Visual Studio Code (VSCode) with the PlatformIO extension for coding the flight computer. This is the recommended setup for new members. VSCode is more capable than the Arduino IDE, and PlatformIO is a more powerful and flexible (important for moving away from Arduino) build system than the Arduino IDE. It also integrates well with GitHub, which we use for version control. Besides PlatformIO, we recommend a number of other extensions, which are listed in the "[Install VSCode](Install-VSCode)" page.
 - [~~Install Visual Studio Code~~](Install-VSCode)
 - [~~Install PlatformIO~~](Install-PlatformIO)
 

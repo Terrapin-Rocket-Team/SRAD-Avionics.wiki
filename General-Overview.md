@@ -30,7 +30,7 @@ Our team researches and develops the main telemetry system for the competition r
 - State estimation
 - Data logging
 - Stage Detection
-- Custom PCB design ([~~Unified Board~~](Unified-Board))
+- Custom PCB design ([Unified Board](Unified-Board))
 
 #### In-Progress Features
 - Live video streaming

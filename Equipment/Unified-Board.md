@@ -28,6 +28,6 @@ The board was designed in KiCad and ordered unsoldered from JLCPCB. The board wa
 - [Teensy 4.1](Teensy-4.1)
 - [RFM69HCW](RFM69HCW)
 - [BNO055](BNO055)
-- [BMP380](BMP380)
+- [BMP390](BMP390)
 - [MAX-M10s](MAX-M10s)
 - [Getting Started With Hardware](Getting-Started-Hardware)
