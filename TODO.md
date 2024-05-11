@@ -14,14 +14,9 @@ These should be guides to setting up the Avionics subteam's development environm
 
 ---
 
-- [Unified Board](Unified-Board)
-- [Teensy 4.1](Teensy-4.1)
-- [STM32](STM32)
-- [MAX-M10s](MAX-M10s)
-- [BNO055](BNO055)
-- [BMP380](BMP380)
-- [RFM69HCW](RFM69HCW)
-- [DS3231](DS3231)
+- [STM32](STM32) - Started
+- [RFM69HCW](RFM69HCW) - Joseph?
+- [DS3231](DS3231) - Varun?
 - [Master Board](Master-Board) (include why it was retired) - Varun?
 
 These are all the sensors and boards we use in the project. They should include spec sheets and information about how they are used in the project.

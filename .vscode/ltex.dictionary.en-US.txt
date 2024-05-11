@@ -12,3 +12,7 @@ async
 IntelliSense
 RecordData
 unsoldered
+microSD
+datasheet
+Sensortec
+Adafruit
