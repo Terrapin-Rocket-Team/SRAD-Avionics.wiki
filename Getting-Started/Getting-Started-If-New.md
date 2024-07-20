@@ -18,7 +18,7 @@ First, install git. Download the appropriate version for your operating system f
 
 When that's done, [install VSCode](Install-VSCode), followed by [~~PlatformIO~~](Install-PlatformIO). As the VSCode page says, we also recommend the C/C++ extension for syntax highlighting and IntelliSense.
 
-If you need a crash course in git, check out [~~this page~~](Using-Git). That will teach you the basics of git and how to use it with GitHub.
+If you need a crash course in git, check out [~~this page~~](Getting-Started-Git). That will teach you the basics of git and how to use it with GitHub.
 
 From there, you should be ready to clone the SRAD_Avionics repository and start coding. You can copy this URL to clone the repository: 
 ```
