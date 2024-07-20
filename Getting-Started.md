@@ -10,7 +10,7 @@ If you are coming from another subteam, and are familiar with C++, start [~~here
 If you already know the basics and are looking for documentation on specific features, go [here](Documentation).
 
 ## Getting started with Hardware:
-If you are new to TRT and/or new to PCB design or CAD work, start [~~here~~](maryland.gov).
+If you are new to TRT and/or new to PCB design or CAD work, check out some of the trainings on the Google Drive.
 
 If you know how to use that software but need help navigating `git` or GitHub, go [~~here~~](Getting-Started-Git).
 
