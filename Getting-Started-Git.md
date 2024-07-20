@@ -1,3 +1,32 @@
+## Table of Contents
+- [Github Tutorial](#github-tutorial)
+   * [What is Version Control?](#what-is-version-control)
+      + [Git](#git)
+      + [Github](#github)
+      + [Repositories](#repositories)
+      + [Branches](#branches)
+      + [Other Features and Resources](#other-features-and-resources)
+   * [Getting Started with Github](#getting-started-with-github)
+      + [Github Desktop](#github-desktop)
+   * [Good Practices](#good-practices)
+      + [Make good and often commits](#make-good-and-often-commits)
+      + [Use Branches](#use-branches)
+      + [Use the Issues Page](#use-the-issues-page)
+- [Avionics Github Guidelines](#avionics-github-guidelines)
+   * [Tasks](#tasks)
+      + [Creating an Issue](#creating-an-issue)
+      + [Assigning Issues](#assigning-issues)
+   * [Completing Tasks](#completing-tasks)
+      + [Creating a Branch](#creating-a-branch)
+      + [Merging Changes](#merging-changes)
+         - [Merging Main into the Branch](#merging-main-into-the-branch)
+         - [Creating a Pull Request](#creating-a-pull-request)
+         - [Completing a Pull Request](#completing-a-pull-request)
+
+
+***
+
+
 # Github Tutorial
 
 ## What is Version Control?
@@ -64,3 +93,57 @@ Branches offer a way to complete work in isolation in conjunction with multiple 
 
 ### Use the Issues Page
 For the Avionics subteam, the workflow for a feature starts with an Issue being created on the repository’s Github page. This way, when a branch is created to complete the work for a given issue or task, it can be associated with a posted Issue, as well as with the user assigned to it who is working on it. This way, corresponding Issues, commits, branches and people which are all related by feature can be connected to better see which parts are associated with each other. By doing this, it’s easier to keep track of which Issues are being worked on, what features each branch is looking to tackle, as well as manage pull requests when it comes to merging the branches. More in-depth guidelines for this can be found here: [Avionics Github Guidelines](https://docs.google.com/document/u/0/d/1JWix6613Fei7fXhVktm-IzMWVOf9MzRd7NVbylHV4LI/edit)
+
+# Avionics Github Guidelines
+
+For the Avionics subteam, a large part of our work and task management will be done on Github, a methodology that is in line with good practices and common usage of version control in software development. For an introduction to Github and version control as a whole, visit the [Github Tutorial](https://docs.google.com/document/u/0/d/1VMnN2_APYLf98HTQyT9oP2ddWB3A6WvjwYnXQ66SGds/edit) documentation guide.
+
+## Tasks
+As an alternative to Kanban Boards and Trello, tasks can be stored on Github via Github Issues. This can be found by visiting the [SRAD Avionics](https://github.com/Terrapin-Rocket-Team/SRAD_Avionics) Github repository, and visiting the Issues tab. 
+
+### Creating an Issue
+Issues in Github are essentially tasks, or a list of things to-do, that represent the next stages of fixes and changes for the repository’s projects. You should create an issue to describe any of the following, if not already there:
+A task you’re currently working on
+A bug/error you found in the code or files that needs addressing
+Next step tasks for a subproject or for once another issue/task has been completed
+Project ideas, or potential tasks for future feature development
+
+Once you have an idea of the task you want to create, press the New Issue button to create a new issue. The issue should have a title that is descriptive yet concise, encapsulating the breadth of the issue. Then, for the description box, the following items should be included:
+A brief description of the issue, and what steps need to be taken for it, or how to start going about the task
+A rough checklist of subtasks/milestones contained within the task that should be hit along the way
+Links to any helpful resources or documentation guides for the task
+
+Once the task’s description has been written, assign a label, or multiple labels, to the task that describe the general areas/topics involved with this issue.
+
+### Assigning Issues
+Once a task has been created, it’ll show up under the general Issues tab on the SRAD_Avionics Github page. The next step would be to find an issue you are interested in, or are willing to pick up. These tasks may be assigned during meetings, assigned to the creator of the issue, or assigned when someone picks up a task that fits their skills. When picking up a task, in the Assignees section within the issue, assign either yourself or someone else to complete the task.
+
+If you find an issue which someone else is already assigned to, but you’d be willing to help or have some helpful feedback or advice for completing the task, leave it as a comment on the issue. The comment section should be used to communicate information about the issue at hand.
+
+## Completing Tasks
+### Creating a Branch
+Once an issue has been assigned, the assignee, or whoever is working on that issue should create a branch for all their development. Branches should be used to develop and push updates related to the task in parallel to other tasks and updates, so that all development relevant to an issue is kept on its corresponding branch.
+
+To create a branch, select Create a branch under the development pane on the issue’s page. Use the default name for the branch, or rename the branch to be the name of the issue that it is correspondent to, if that is a unique identifier. If the branch should not work off the changes in the main branch, choose another branch as the source, and then checkout/open the branch locally.
+
+All changes and work should be done on this new branch. If others are working on the issue, they can just check out the branch locally, or view it on the Github site. As work is being done, make sure to check off the checklist items under the issue’s description to indicate the milestones/progress being achieved.
+
+### Merging Changes
+When the branch is finished with its development, its changes need to be merged back into the main branch to be included in the primary version of the repository. This is done in 3 main steps:
+
+#### Merging Main into the Branch
+While development has occurred on this branch, changes may have been made to the main branch of the repository, as other tasks are being worked on in parallel and other updates are being made. To ensure that the newest updates in the main branch are included in the version of code that is on the branch, create a merge commit of the main branch into the branch involved with the issue at hand. 
+
+Ideally, there would be no conflicts when doing this and the branch has worked on changes independent of the main branch’s development. However, if there are conflicted files when merging the branches, indicating that both the main branch and the local branch modified the same file, you will have to manually resolve these conflicts. Using the commit history available through Git locally or Github, contact the person/people who made the commit(s) that modified the same file. Work with them to determine which changes are crucial and should be included, and not overridden by current changes on the branch related to the worked-on issue.
+
+If you have [Git in VSCode](https://code.visualstudio.com/docs/sourcecontrol/intro-to-git), you can use that as a code editor to resolve conflicts present within coding files. The full documentation for VSCode’s [Merge Editor](https://code.visualstudio.com/docs/sourcecontrol/overview#_merge-conflicts) can help with this. Using the Merge Editor, these conflicts can be resolved by either accepting the incoming change (from the main branch), or keeping the current change (version present on the task’s branch). If a conflict is simply adding in new lines of code, overwriting blank spaces, accept the version of the conflict with the new code, but make sure you communicate with the other team member to ensure both codebase versions reconcile well. When you are done, complete the merge.
+
+#### Creating a Pull Request
+Once the branch’s version has caught up with all the updates, a Pull Request will need to be opened to get the changes into the main branch of the repository. This can be done on the Github site, or can be done with the Create a Pull Request button within Github Desktop. On the Pull Request Creation screen, a few things will need to be included.
+
+First, write a concise title that describes the issue and the subtasks that were completed to work towards it. This can resemble the name of the original issue. Then, in the description, include a more thorough description of the issue and all changes that are made. This description should address all changed files that this Pull Request is attempting to merge, and what changes they implement, as well as how they affect the overall project. If parts of the code, or certain files, had/do yield a merge conflict, explain each conflicted file as well as how the decisions were made for which version of the branches to accept. Essentially, the description should encompass the changes that are trying to be made to the main branch, as well as include the reasoning behind changes to files that were within the main branch’s version (via conflict resolutions). If it satisfies this theme, the description need not be excessively long.
+
+Assign the Pull Request labels that correspond to the original issue, and then assign reviewers and assignees. Assign the team lead (Varun Unnithan, me 🙂), or someone else who will be responsible for looking over the pull request and merging it to the Assignees section. If there are other people who should look over the changes and make sure it’s good before merging, assign them as a Reviewer of the pull request. When that is all done, create the pull request.
+
+#### Completing a Pull Request
+Pull requests should be audited and looked over by anyone assigned to the pull request, or was noted as a reviewer for it. When looking over a pull request, any concerns can be taken up with the creator of the pull request, and can be written in the comments section of the pull request. For any reviewers, leave a comment once reviewed if the pull request looks good, saying you looked over it. Once it has been reviewed, these changes will be merged into the main branch.
