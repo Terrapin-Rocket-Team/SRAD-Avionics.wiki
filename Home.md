@@ -1,6 +1,6 @@
 # Welcome to the SRAD_Avionics wiki!
 
-#NOTE: Most of this wiki is defunct as of 9/23/24. It will be updated soon<sup>tm</sup>.
+# NOTE: Most of this wiki is defunct as of 9/23/24. It will be updated soon<sup>tm</sup>.
 
 
 
