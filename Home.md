@@ -1,5 +1,9 @@
 # Welcome to the SRAD_Avionics wiki!
 
+#NOTE: Most of this wiki is defunct as of 9/23/24. It will be updated soon<sup>tm</sup>.
+
+
+
 This will become the new home for up-to-date documentation, tutorials, and information about TRT's Student Researched and Developed (SRAD) Avionics platform.
 
 More information will come as documentation is added. Please feel free to contribute if you can.
